@@ -85,11 +85,11 @@ Viljamin polku palvelun ensimmäisestä käyttökerrasta.
 
 [[/new user - customer journey - Viljami.png]]
 
-## Yleinen käyttötapaus
+## Tärkeimmät käyttötapaukset
 
-* Palvelun kannalta tärkeät käyttötapaukset yhteiskuvassa (Use Case Diagram)
+Diagrammi ei sisällä käyttäjätileihin liittyviä yleisiä käyttötapauksia kuten rekisteröityminen yms.
 
-![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Use%20Case%20-%20New%20Page.png)
+[[/use case diagram.png]]
 
 | Käyttötapaus | | | 
 |:-:|:-:|:-:|
