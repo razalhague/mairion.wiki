@@ -75,11 +75,13 @@ Sivustolle on suunnitteilla kolmen tason käyttäjätilejä: perustoiminnot, tii
 
 ## Sidosryhmäkuva (Stakeholder map)
 
+Sivuston pääkäyttäjätyypit. Ei sisällä mitään ryhmiä jotka eivät suoraan käytä palvelua.
+
 [[/actor map.png]]
 
 ## Asiakaspolku (Customer Journey)
 
-Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
+Viljamin polku palvelun ensimmäisestä käyttökerrasta.
 
 [[/new user - customer journey - Viljami.png]]
 
