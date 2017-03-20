@@ -1,11 +1,11 @@
 # Vaatimusmäärittely
 
-## Sisällysluettelo ?
+## Sisällysluettelo
 
 * [Asiakastarina]()
 * [Sidosryhmät ja profiilikuvaukset]()
 * [Sidosryhmäkuva]()
-* [Asiakastpolku]()
+* [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
@@ -18,15 +18,18 @@
 
 Tämä dokumentti kuvailee alustavasti koodinimi "Mairion" tehtävien- ja ajanhallintasivuston vaatimusmäärittelyn.
 
+
 ### Palvelukuvaus
 
 Mairionilla käyttäjä voi suunnitella ja hallita useita eri projekteja, asettaa tavoitteita eri kokoisille ajanjaksoille, seurata tehtäviin käytettyä aikaa, sekä katselmoida tuottavuuttaan.
 
 Mairion ottaa paljon vaikutteita Scrumista, mutta soveltuu useiden rinnakkaisten projektien hallintaan.
 
+
 ### Tilaaja
 
 Vaatimusmäärittely tehdään Ohjelmistosuunnittelu kurssille harjoitustyönä ja kuvaa JavaEE kurssille harjoitustyönä tehtävää järjestelmää.
+
 
 ### Toimittaja
 
@@ -58,23 +61,16 @@ Kun Viljami vihdoin valmistuu, hän merkitsee "Valmistu koulusta" tehtävän mer
 
 ## Sidosryhmät ja profiilikuvaukset
 
-Sivustolle on suunnitteilla kolmen tason käyttäjätilejä: perustoiminnot, tiimitoiminnot, ja organisaatiotoiminnot. Lisäksi perustilin omaava voi toimia tiimin tai organisaation jäsenenä, joten yhteensä erilaisia käyttäjärooleja on yhteensä viisi. Perustili on tarkoitettu lähinnä yksityisasiakkaille ja yksityisille elinkeinonharjoittajille, tiimi-tili mikro- ja pienyrityksille sekä pienille yhteisöille, ja organisaatio-tili keskisuurille ja suurille yrityksille ja yhteisöille.
+Sivustolle on suunnitteilla kolmen tason käyttäjätilejä: perustoiminnot, tiimitoiminnot, ja organisaatiotoiminnot. Lisäksi perustilin omaava voi toimia tiimin tai organisaation jäsenenä, joten erilaisia käyttäjärooleja on yhteensä viisi. Perustili on tarkoitettu lähinnä yksityisasiakkaille ja yksityisille elinkeinonharjoittajille, tiimi-tili mikro- ja pienyrityksille sekä pienille yhteisöille, ja organisaatio-tili keskisuurille ja suurille yrityksille ja yhteisöille.
 
-* [Esimerkki persoonat eri profiileille](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/esimerkki-asiakasprofiilit.md)
-
-| Sidosryhmä/asiakasprofiili | Tehtävä | Muuta |
-|:-: | :-: | :-: |
-| [Asiakasprofiili-1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | Jarmo Mainio, 27, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta  | (Matematiikan opettaja) |
-| [Asiakasprofiili-2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | Rigu Rich, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land | Ulkomaalainen |
-| [Asiakasprofiili-3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | Siiri Koikkalainen 99, suurmummo, Hankasalmi,  | (Sokea) | 
-| [Asiakasprofiili-4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | John Rambu, 55, tuntematon, Helsinki, (Bad Man) | Hankala asiakas | 
-| [Asiakasprofiili-4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | Sad Frog 26 |  | Kiusantekijä | |
-|[Sidosryhmä-1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) |  Mungo consulting Oy | Palvelun tarjoaja |
-| [Sidosryhmä-2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | RahoittajaA |  |Yrityksen osakas, Mauri Bosse, omistaa 5 % | |
-| [Sidosryhmä-3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | TuotantotiimiA | yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö | |
-| SuurAsiakasA |  | NordMan Oy, yritysasiakas | |
-| Bad Man |  |Kiusantekijä | |
-| Snake Consulting Oy | | kilpailija | |
+| Rooli | Nimi/Linkki | Kuvaus |
+| :-: | :-: | :-: |
+| perustili | [[Viljami]] |  |
+| tiimi-tili | [[Elli]] |  |
+| tiimin jäsen | [[Jorma]] |  |
+| organisaatio-tili | [[Erkki]] |  |
+| organisaation jäsen | [[Iida]] |  |
+| Mairion ylläpitäjä | [[Armi]] |  |
 
 
 ## Sidosryhmäkuva (Stakeholder map)
