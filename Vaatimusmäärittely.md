@@ -75,7 +75,7 @@ Sivustolle on suunnitteilla kolmen tason käyttäjätilejä: perustoiminnot, tii
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Sidosryhm%C3%A4kartta%20.jpeg)
+[[/actor map.png]]
 
 ## Asiakaspolku (Customer Journey)
 
