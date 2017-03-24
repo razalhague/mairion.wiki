@@ -91,13 +91,10 @@ Diagrammi ei sisällä käyttäjätileihin liittyviä yleisiä käyttötapauksia
 
 [[/use case diagram.png]]
 
-| Käyttötapaus | | | 
-|:-:|:-:|:-:|
-| [Rekisteröityminen](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md) | | |
-| [Salasanan vaihto](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md) | | |
-| [Avatarin valinta](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md) | | |
-| [Salasanan vaihto](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md) | | |
-
+| Käyttötapaus |
+|:-:|
+| [[Tehtävän lisäys]] |
+| [[Tavoitteen asettaminen ajanjaksolle]] |
 
 ## Palveluun liittyvät toiminnalliset vaatimukset
 
@@ -131,9 +128,18 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset
 
+* järjestelmän tuottaman HTML koodin täytyy läpäistä W3C:n validaattori
+* järjestelmässä olevan CSS koodin täytyy läpäistä W3C:n validaattori
+
 ### Suorituskyky? 
 
+* järjestelmän vastaus-ajan täytyy pysyä alle puolen sekunnin 1000 yhtäaikaisen käyttäjän kuormalla
+* järjestelmän täytyy pystä tallentamaan 100 000 käyttäjätiliä ja 100 000 000 tehtävää
+
 ### Tietoturva?
+
+* järjestelmä ei saa olla altis XSS haavoittuvuuksille
+* järjestelmä ei saa olla altis XSRF haavoittuvuuksille
 
 ### Käytettävyys
 
