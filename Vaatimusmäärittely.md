@@ -99,7 +99,7 @@ Diagrammi ei sisällä käyttäjätileihin liittyviä yleisiä käyttötapauksia
 ## Palveluun liittyvät toiminnalliset vaatimukset
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|:-----:|:-----:|:-----:|:-----:|:-----:|
 |MRN0001| Palvelu täytyy toteuttaa Javalla | Tekninen | - | P1 |
 |MRN0002| Tietojen tallennus ja haku tietokantaan/-kannasta täytyy toteutta JPA:lla | Tekninen | - | P1 |
 |MRN0003| Käyttöliittymässä täytyy käyttää datasidonnaisia komponentteja | Tekninen | - | P1 |
@@ -151,7 +151,7 @@ Diagrammi ei sisällä käyttäjätileihin liittyviä yleisiä käyttötapauksia
 | [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 8](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 91(https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| [Ominaisuus 9](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
 
 ## Julkaisun suunnitelma
