@@ -135,6 +135,10 @@ Diagrammi ei sisällä käyttäjätileihin liittyviä yleisiä käyttötapauksia
 
 
 ## Palvelu MockUp-prototyyppi
+
+[Käyttöliittymän MockUp](https://ninjamock.com/s/2T4JL)
+
+
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
   * Kirjataan tärkeimmät ominaisuudet
