@@ -98,54 +98,40 @@ Diagrammi ei sisällä käyttäjätileihin liittyviä yleisiä käyttötapauksia
 
 ## Palveluun liittyvät toiminnalliset vaatimukset
 
-  * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
-
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | "ASAP"-tuotantotiimi | P1 |
-|YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
-|YVA0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | totetuts |  "ASAP"-tuotantotiimi | P5 |
+|MRN0001| Palvelu täytyy toteuttaa Javalla | Tekninen | - | P1 |
+|MRN0002| Tietojen tallennus ja haku tietokantaan/-kannasta täytyy toteutta JPA:lla | Tekninen | - | P1 |
+|MRN0003| Käyttöliittymässä täytyy käyttää datasidonnaisia komponentteja | Tekninen | - | P1 |
+|MRN0004| Käyttöliittymä täytyy olla MVC arkkitehtuurin mukainen | Tekninen | - | P1 |
+|MRN0005| MVC arkkitehtuuri tulee toteutta Springillä | Tekninen | - | P1 |
+|MRN0006| Kaikkien järjestelmässä käytettävän ulkoisen koodin lisenssien täytyy olla yhteensopivia AGPL 3.0:n kanssa | Tekninen | - | P1 |
+|MRN0007| Järjestelmän täytyy automaattisesti laskea tehtävälle aika-arvio jos sen ala-tehtäville on manuaalisesti asetettu aika-arviot | toiminnallinen | tehtävienhallinta | P3 |
+|MRN0008| Järjestelmän täytyy näyttää aikajakso-näkymässä siihen valittujen tehtävien eteneminen palkki-diagrammilla | toiminnallinen | tavoitteidenhallinta | P3 |
+|MRN0009| Aikajaksoa suunnitellessa tehtävästä täytyy pystyä valitsemaan pala sillä aikajaksolla toteutettavaksi | toiminnallinen | tavoitteidenhallinta | P3 |
+|MRN0010| Tehtävä täytyy pystyä merkitsemään käsitellyksi; joko tehdyksi, tai tekemättä jätetyksi | toiminnallinen | tavoitteidenhallinta | P3 |
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
-
-Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
-
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
-
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
-
-ohjelmiston osa-alueita/lohkoja?
-
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset
 
 * järjestelmän tuottaman HTML koodin täytyy läpäistä W3C:n validaattori
 * järjestelmässä olevan CSS koodin täytyy läpäistä W3C:n validaattori
+* järjestelmän web-käyttöliittymä täytyy olla soveltuva automatisoituun testaukseen
+* järjestelmän back-end täytyy olla kattavasti unit-testattu
+* järjestelmän täytyy sisältää asetus joka helpottaa sen käyttöä värisokeille
 
-### Suorituskyky? 
+### Suorituskyky
 
 * järjestelmän vastaus-ajan täytyy pysyä alle puolen sekunnin 1000 yhtäaikaisen käyttäjän kuormalla
 * järjestelmän täytyy pystä tallentamaan 100 000 käyttäjätiliä ja 100 000 000 tehtävää
 
-### Tietoturva?
+
+### Tietoturva
 
 * järjestelmä ei saa olla altis XSS haavoittuvuuksille
 * järjestelmä ei saa olla altis XSRF haavoittuvuuksille
-
-### Käytettävyys
-
-  * Mitä on otettava huomioon ?
-  * Asiakkaan toiveet ?
-  * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
 
 
 ## Palvelu MockUp-prototyyppi
