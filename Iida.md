@@ -1,9 +1,10 @@
 # Iida
 
-* Iida 
+* Iida
 * 33-vuotias projektipäällikkö
 
-Mairionin käyttökohde: yritystoiminta
+
+Iida käyttää Mairionia osana keskisuuren IT-alan yrityksen organisaatiota, jossa hän työskentelee. Yritys maksaa organisaatio-ominaisuuksista, ja Iida toimii on annettu tiimin vetäjän rooli. Hänelle tärkeimpiä ominaisuuksia ovat tehtävien delegointi, tehtävistä keskustelu, sekä raporttien laatimiseen ja lähettämiseen esimiehelleen.
 
 
 ### Ryhmä/segmentti:
