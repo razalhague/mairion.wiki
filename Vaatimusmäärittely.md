@@ -93,7 +93,7 @@ Diagrammi ei sisällä käyttäjätileihin liittyviä yleisiä käyttötapauksia
 
 | Käyttötapaus |
 |:-:|
-| [[Tehtävän lisäys]] |
+| [[Tehtävän muokkaus]] |
 | [[Tavoitteen asettaminen ajanjaksolle]] |
 
 ## Palveluun liittyvät toiminnalliset vaatimukset
