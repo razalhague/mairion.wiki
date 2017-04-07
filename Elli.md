@@ -3,7 +3,7 @@
 * Elli 
 * 27-vuotias pienyrittäjä
 
-Mairionin käyttökohde: yritystoiminta
+Elli käyttää Mairionia omistamansa pienyrityksen hallinnointiin. Hän maksaa tiimi-ominaisuuksista. Hänellä on kaksi osa-aikaista työntekijää ketkä hän on kutsunut tiiminsä jäseniksi järjestelmässä. Ellille tärkeimmät ominaisuudet ovat tehtävien delegointi tiimin jäsenille, tiimin jäsenten käyttämän ajan seuranta, tehtävä-templatet, sekä deadlinet.
 
 
 ### Ryhmä/segmentti:
