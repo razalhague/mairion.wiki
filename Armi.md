@@ -3,7 +3,7 @@
 * Armi 
 * 22-vuotias ylläpitäjä
 
-Mairionin käyttökohde: työtehtävien seuranta
+Armi käyttää Mairionia työtehtävien seurantaan Mairionin ylläpitäjänä. Hänelle tärkeimpiä ominaisuuksia ovat tilienhallinta, debug-työkalut ja muiden käyttäjien kanssa keskustelu.
 
 
 ### Ryhmä/segmentti:
