@@ -11,7 +11,8 @@ Käyttäjä muokkaa järjestelmässä jo olevan tehtävän tietoja.
 ### Meta-data
 
 * Laatija: Ville Jokela
-* Päiväys / Versio: 2017-04-07 / 1.0
+* Päiväys: 2017-04-07
+* Versio: 1.0
 * Prosessi: tehtävien hallinta
 	
 ### Käyttäjäroolit
@@ -27,7 +28,7 @@ Käyttäjä muokkaa järjestelmässä jo olevan tehtävän tietoja.
 
 ### Käyttötapauksen kuvaus
 
-1. Käyttäjä avaa tehtävän muokkaus-tilassa. (P3) 
+1. Käyttäjä avaa tehtävän muokkaus-tilassa. (P1) 
 2. Käyttäjä muokkaa tehtävän tietoja.
 3. Käyttäjä tallentaa muutokset.
 4. Järjestelmä tarkistaa että kenttiin syötetyt arvot ovat niille asetetuissa rajoissa. (P2)
