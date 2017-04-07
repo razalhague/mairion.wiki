@@ -1,11 +1,10 @@
 # Viljami
 
-* Viljami Viljamsson
+* Viljami
 * 31-vuotias opiskelija
-* monia harrastuksia
 * kaikki yhtäläisyydet vaatimusmäärittelyn laatijaan täysin satunnaisia
 
-Mairionin käyttökohde: opiskelu, harrastukset
+Viljami käyttää Mairionia opiskelunsa ja harrastustena seuraamiseen. Tärkeimmät ominaisuudet hänelle ovat aikajaksojen suunnittelu ja katselmointi, sumea ajoitus, sekä toistuvat tehtävät.
 
 
 ### Ryhmä/segmentti:
