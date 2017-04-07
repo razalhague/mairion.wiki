@@ -1,4 +1,4 @@
-# Käyttäjätilin luonti
+# Tehtävän valinta ajanjaksolle
 
 * Osa-alue: ajanhallinta
 * Status (Ehdotus/Hyväksytty/Hylätty)
