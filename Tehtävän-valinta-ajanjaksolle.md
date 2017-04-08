@@ -34,12 +34,13 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-N/A
+1. Tehtävä täytyy pystyä valitsemaan tavoitteeksi usealle ajanjaksolle.
+2. Kun tavoite on saavutettu, tämä täytyy näyttää käyttäjälle.
 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-N/A
+1. Tavoitteen tallennus ei saa normaalitilanteessa kestää yli puolta sekunttia.
 
 
 ### Ominaisuuteen liittyvät rajaukset
@@ -51,8 +52,11 @@ N/A
 
 | Testi | Testin lähde |
 | :-: | :-: |
-| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |
-
+| [[Tehtävän valinnan vastausaika]] | [[Tavoitteen asettaminen ajanjaksolle#muut-vaatimukset]] |
+| [[Tehtävän valinnan epäonnistuminen]] | [[Tavoitteen asettaminen ajanjaksolle#poikkeukset]] |
+| [[Tehtävän tavoitteen epävalidit lisätiedot]] | [[Tavoitteen asettaminen ajanjaksolle#poikkeukset]] |
+| [[Tavoitteen saavuttamisen näyttö]] | [[#Ominaisuuteen liittyvät toiminnalliset vaatimukset]] |
+| [[Tehtävän valinta usealle ajanjaksolle]] | [[#Ominaisuuteen liittyvät toiminnalliset vaatimukset]] |
 
 
 ###  Aikataulu
