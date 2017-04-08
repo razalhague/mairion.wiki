@@ -146,9 +146,6 @@ Diagrammi ei sisällä käyttäjätileihin liittyviä yleisiä käyttötapauksia
 | [[Käyttäjätilin luonti]] | P1 | tilinhallinta |
 | [[Tehtävän luonti]] | P1 | tehtävienhallinta |
 | [[Tehtävän valinta ajanjaksolle]] | P1 | ajanhallinta |
-| [[Käyttäjänimen vaihto]] | P1 | tilinhallinta |
-| [[Salasanan vaihto]] | P1 | tilinhallinta |
-| [[Tehtävän muokkaus]] | P1 | tehtävienhallinta |
 
 
 ## Julkaisun suunnitelma
