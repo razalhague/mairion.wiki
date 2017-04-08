@@ -55,8 +55,8 @@ N/A
 | [[Tehtävän valinnan vastausaika]] | [[Tavoitteen asettaminen ajanjaksolle#muut-vaatimukset]] |
 | [[Tehtävän valinnan epäonnistuminen]] | [[Tavoitteen asettaminen ajanjaksolle#poikkeukset]] |
 | [[Tehtävän tavoitteen epävalidit lisätiedot]] | [[Tavoitteen asettaminen ajanjaksolle#poikkeukset]] |
-| [[Tavoitteen saavuttamisen näyttö]] | [[Tehtävän valinta ajanjaksolle#Ominaisuuteen liittyvät toiminnalliset vaatimukset]] |
-| [[Tehtävän valinta usealle ajanjaksolle]] | [[Tehtävän valinta ajanjaksolle#Ominaisuuteen liittyvät toiminnalliset vaatimukset]] |
+| [[Tavoitteen saavuttamisen näyttö]] | [[Tehtävän valinta ajanjaksolle#ominaisuuteen liittyvät toiminnalliset vaatimukset]] |
+| [[Tehtävän valinta usealle ajanjaksolle]] | [[Tehtävän valinta ajanjaksolle#ominaisuuteen liittyvät toiminnalliset vaatimukset]] |
 
 
 ###  Aikataulu
