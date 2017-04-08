@@ -35,7 +35,7 @@ Tarkistetaan että käyttäjä pysyy ajantasalla tavoitteistaan.
 3. käyttäjä asettanut tehtävät tavoitteeksi ajanjaksolle
    * yhden tavoitteen tyyppi on "valmiiksi"
    * yhden tavoitteen tyyppi on "vähintään", tuntimääränä 1 tunti
-   * yhden tavoitteen tyyppi on "enintään", tuntimääränä 2 tuntia
+   * yhden tavoitteen tyyppi on "enintään", tuntimääränä 1 tuntia
    * yhden tavoitteen tyyppi on "mahdollisesti"
 
 
