@@ -13,12 +13,12 @@
 
 ### Testin kuvaus
 
-Tarkista että käyttäjä saa viestin tavoitteen asettamisen epäonnistumisesta tietokannan pettäessä.
+Tarkista että järjestelmä kykenee vastaamaan nopeasti normaalikuormituksen alla.
 
 
 ### Testin tavoite
 
-Tarkistetaan että järjestelmä pystyy toimimaan järkevästi yhden komponentin pettäessä.
+Tarkistetaan että järjestelmän toiminta on jouhevaa normaalikuormituksella.
 
 
 ### Linkit
