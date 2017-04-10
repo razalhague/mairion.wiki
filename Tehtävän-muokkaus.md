@@ -60,4 +60,6 @@ Tehtävän muokkausta käytetään lähinnä uusia tehtäviä lisätessä. Norma
 
 ### Muuta
 
-N/A
+Viestiyhteyskaavio:
+
+[[/modify-task.png]]
